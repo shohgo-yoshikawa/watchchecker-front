@@ -868,6 +868,18 @@
   line-height: 1.8;
 }
 
+/* ========================================
+   サーバー起動に関する注意書き
+======================================== */
+.login-server-notice {
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #777;
+  /* text-align: center; */
+}
+
 /* ログアウトボタン */
 .watch-logout-button {
   padding: 8px 16px;
